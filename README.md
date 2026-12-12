@@ -154,6 +154,8 @@ A curated list of awesome reversing resources
 * [bap](https://github.com/BinaryAnalysisPlatform/bap)
 * [angr](https://github.com/angr/angr)
 
+* [revkit](https://github.com/desiha078-create/revkit)
+
 ## Bytecode Analysis
 
 *Bytecode Analysis Tools*
